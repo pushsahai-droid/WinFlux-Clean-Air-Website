@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureVent - Help & Support</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">WinFlux</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="guidance.html">Product Guide</a>
+            <a href="maintenance.html">Maintenance</a>
+            <a href="cleaning.html">Cleaning</a>
+            <a href="help.html" class="active">Help/Support</a>
+        </nav>
+    </header>
+
+    <section class="container">
+        <h2>Customer Support & Complaint Form</h2>
+        <p class="subtext" style="text-align: center;">Our dedicated support team is ready to assist you. Please fill out the form below.</p>
+        
+        <div class="form-container">
+            <form onsubmit="event.preventDefault(); submitComplaint();">
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="e.g., (555) 123-4567">
+                </div>
+                
+                <div class="form-group">
+                    <label for="issue">Describe Your Issue in Detail</label>
+                    <textarea id="issue" name="issue" required placeholder="My unit is showing a pulsing light and the fan won't spin..."></textarea>
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%;"><i class="fas fa-paper-plane icon"></i> Submit Request</button>
+            </form>
+
+            <div class="support-info">
+                <p>Alternatively, you can email our support line directly:</p>
+                <p>Support Email: <a href="mailto:support@purevent.com">support@purevent.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
